@@ -1,15 +1,18 @@
-COMMAND V2.0 — Personal Command Centre (PWA)
+COMMAND V2.1 — Personal Command Centre (PWA)
 
 CONTENTS
 - index.html: dashboard app
 - manifest.webmanifest: install metadata
-- sw.js: offline service worker (V2 cache)
+- sw.js: offline service worker (V2.1 cache)
 - icon-192.png and icon-512.png: app icons
 
-V2.0 CHANGES
-- Preserves all five original sections and the existing localStorage key so existing on-device records can carry forward.
-- Adds an ADR revision centre, responsibility prompts, Electronic Warfare / radio revision prompts, ePAR objective tracker, and course tracker.
-- Keeps the existing Volvo fuel/maintenance log, emergency fund tracker, Daily Command and Social Wingman.
+V2.1 CHANGES
+- Adds a combined Army and personal development calendar.
+- Record courses, revision sessions, ePAR / assessments and personal qualifications.
+- Each entry supports an activity date, optional deadline / end date, location and status (Planned, In Progress, Completed).
+- Includes a current-month overview, all-activity list, status updates and removal.
+- Preserves the original five dashboard areas and existing localStorage key, so existing on-device records remain available.
+- Retains ADR, Electronic Warfare / radio revision prompts, ePAR objectives, Volvo records, emergency fund, Daily Command and Social Wingman.
 
 DEPLOYMENT
 1. Extract this ZIP. Upload the contents of command-dashboard/ to the root of the existing GitHub Pages repository (kandys4u/command-dashboard), replacing the previous app files.
