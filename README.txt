@@ -1,19 +1,25 @@
-COMMAND — Personal Command Centre (PWA)
+COMMAND V2.0 — Personal Command Centre (PWA)
 
 CONTENTS
 - index.html: dashboard app
 - manifest.webmanifest: install metadata
-- sw.js: offline service worker
+- sw.js: offline service worker (V2 cache)
 - icon-192.png and icon-512.png: app icons
 
-INSTALL ON IPHONE
-1. Upload the contents of this folder to a static web host that serves HTTPS (for example, a GitHub Pages or Netlify site).
-2. Open the HTTPS address in Safari on your iPhone.
-3. Tap Share, then Add to Home Screen. Confirm the name COMMAND and tap Add.
-4. Launch COMMAND from the Home Screen.
+V2.0 CHANGES
+- Preserves all five original sections and the existing localStorage key so existing on-device records can carry forward.
+- Adds an ADR revision centre, responsibility prompts, Electronic Warfare / radio revision prompts, ePAR objective tracker, and course tracker.
+- Keeps the existing Volvo fuel/maintenance log, emergency fund tracker, Daily Command and Social Wingman.
 
-DATA & LIMITATIONS
-- Dashboard entries are saved in local browser storage on the device. Clearing Safari website data may erase them.
-- Gmail and Google Calendar buttons open the corresponding websites; account syncing/OAuth is not configured in this standalone build.
-- No data is sent to a server by this app. Do not enter classified, sensitive service, or other confidential information.
+DEPLOYMENT
+1. Extract this ZIP. Upload the contents of command-dashboard/ to the root of the existing GitHub Pages repository (kandys4u/command-dashboard), replacing the previous app files.
+2. Commit the changes and allow GitHub Pages to publish.
+3. On iPhone, open the existing Home Screen app while online. If it shows the old version, close it fully and reopen after the service worker refreshes; alternatively open the site in Safari and refresh.
+
+DATA & SECURITY
+- Dashboard entries are stored in local browser storage on the device; clearing Safari website data may erase them.
+- The app does not send dashboard entries to a server. The website source itself is public when hosted in a public GitHub repository.
+- Do not enter classified, operationally sensitive, personal service, financial-account, or other confidential information.
+- Gmail and Google Calendar buttons open their websites; OAuth/account syncing is not configured.
 - This is a personal productivity tool, not an official MOD application.
+- Revision prompts are not a substitute for current authorised course material, regulations or equipment references.
