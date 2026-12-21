@@ -26,3 +26,14 @@ DATA & SECURITY
 - Gmail and Google Calendar buttons open their websites; OAuth/account syncing is not configured.
 - This is a personal productivity tool, not an official MOD application.
 - Revision prompts are not a substitute for current authorised course material, regulations or equipment references.
+
+
+COMMAND V2.2 additions
+- Download a JSON backup from Daily Command > V2.2 Data Protection.
+- Restore a prior COMMAND JSON backup; restoration replaces current local records.
+- Training calendar shows overdue, due-today, due-tomorrow and next-30-day items.
+- Enable browser notifications for due-today/tomorrow alerts while the app is open.
+- Export unfinished dated activities as an .ics calendar file for Apple Calendar or Google Calendar import.
+- Existing localStorage key is preserved to retain V2.1 data.
+
+Important: data remains local to the browser/device. Background push reminders and automatic Google/Apple Calendar account sync are not provided. Back up before clearing browser data or changing devices.
