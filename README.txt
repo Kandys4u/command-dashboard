@@ -1,12 +1,12 @@
-COMMAND V2.1 — Personal Command Centre (PWA)
+COMMAND V2.2 — Personal Command Centre (PWA)
 
 CONTENTS
 - index.html: dashboard app
 - manifest.webmanifest: install metadata
-- sw.js: offline service worker (V2.1 cache)
+- sw.js: offline service worker (V2.2 cache)
 - icon-192.png and icon-512.png: app icons
 
-V2.1 CHANGES
+V2.1 FOUNDATION (RETAINED)
 - Adds a combined Army and personal development calendar.
 - Record courses, revision sessions, ePAR / assessments and personal qualifications.
 - Each entry supports an activity date, optional deadline / end date, location and status (Planned, In Progress, Completed).
